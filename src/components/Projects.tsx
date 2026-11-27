@@ -59,10 +59,10 @@ const PROJECTS: Project[] = [
     image: discordImg,
   },
   {
-    title: "Solar Car Telemetry & Forecasting",
+    title: "Solar Irradiance Forecasting",
     description:
-      "Telemetry dashboard and solar energy forecasting tool using GPX routes, weather data, and photovoltaic modeling.",
-    tags: ["Kotlin", "Jetpack Compose", "Python", "pvlib", "Open-Meteo"],
+      "Developed a Python-based solar forecasting tool using GPX route data, weather forecasts, and photovoltaic modeling for Texas A&M Solar Car Racing.",
+    tags: ["Python", "pvlib", "Open-Meteo", "Folium", "GPX"],
     accentHue: 35,
     video: solarVideo,
   },
@@ -93,8 +93,8 @@ const PROJECTS: Project[] = [
   },
   {
     title: "Mauly and Molly",
-    description: "Original game concept built from scratch.",
-    tags: ["Game Development"],
+    description: "A roguelike hack-and-slash game made in 2 days for the ScoreSpace Game Jam.",
+    tags: ["Unity", "C#"],
     links: [
       {
         label: "Play",
@@ -106,8 +106,8 @@ const PROJECTS: Project[] = [
   },
   {
     title: "Space Race",
-    description: "Space-themed game development project.",
-    tags: ["Game Development"],
+    description: "A sidescrolling shooter game in Unity made for Adventure GameJam 2023.",
+    tags: ["Unity", "C#"],
     links: [
       { label: "GitHub", url: "https://github.com/raf-aye/Space-Race" },
       { label: "Play", url: "https://thatmajesticguy.itch.io/space-race" },

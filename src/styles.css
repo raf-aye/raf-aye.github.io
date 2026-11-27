@@ -917,6 +917,23 @@
   .project-slide-title {
     font-size: 22px;
   }
+
+  .project-slide-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project-slide-tags {
+    flex: none;
+    width: 100%;
+  }
+
+  .project-links {
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    width: 100%;
+  }
 }
 
 /* ─── Skill cards ─────────────────────────────────────────────── */
